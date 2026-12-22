@@ -1,0 +1,6 @@
+{
+  "accept": {
+    "open-route src/app/api/contact/route.ts": "Public contact form; emails one fixed address",
+    "open-route src/app/api/revalidate/route.ts": "Only refreshes public pages, for four known content types"
+  }
+}
